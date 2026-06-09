@@ -127,7 +127,7 @@ const portfolioData = {
             description: "An automated bot designed to streamline job applications on platforms like LinkedIn and Naukri.",
             techStack: ["Python", "Automation", "Bot"],
             links: [
-                { url: "https://github.com/Vipuljain8815/auto_applier_jobs", label: "View on GitHub" }
+                { url: "https://github.com/Vipuljain8815/unified_job_applier", label: "View on GitHub" }
             ]
         },
         {
