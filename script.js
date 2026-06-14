@@ -167,5 +167,5 @@ function injectData() {
         <a href="mailto:${portfolioData.links.email}" class="social-link">Email</a>
     `;
     
-    document.getElementById('footer-copyright').innerHTML = `&copy; ${new Date().getFullYear()} ${portfolioData.personal.name}. All rights reserved.`;
+    document.getElementById('footer-copyright').innerHTML = `&copy; 2026 ${portfolioData.personal.name}. All rights reserved and secured by <a href="https://sethji-solutions.vercel.app/" target="_blank" style="color: inherit; text-decoration: underline;">Sethji Solutions Private Limited</a>`;
 }
