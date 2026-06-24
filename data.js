@@ -18,7 +18,7 @@ const portfolioData = {
         }
     },
     links: {
-        cv: "https://drive.google.com/file/d/1dBKszzav-jYTgX0SEDR9Eh1hDLhZKDjc/view?usp=drive_link",
+        cv: "https://drive.google.com/file/d/1FJVuc_02EGiMW_Z0NssaMfIYwi3Z415m/view?usp=sharing",
         linkedin: "https://linkedin.com/in/vipul-jain-683b0a142",
         github: "https://github.com/Vipuljain8815",
         naukri: "https://www.naukri.com/mnjuser/profile",
