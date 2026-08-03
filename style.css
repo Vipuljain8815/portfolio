@@ -245,7 +245,8 @@ main {
     min-height: 85vh;
     display: flex;
     align-items: center;
-    padding-top: 5rem;
+    padding-top: 8rem; /* Increased padding to fix low space below navbar */
+    padding-bottom: 4rem; /* Added breathing room at the bottom */
 }
 
 .hero-content {
@@ -590,7 +591,7 @@ main {
     
     .hero-section {
         min-height: 70vh;
-        padding-top: 6rem;
+        padding-top: 8rem; /* Increased for mobile as well */
     }
     
     .section {
